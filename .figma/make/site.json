@@ -1,1 +1,10 @@
-{}
+{
+  "description": "A smart lending platform for borrowers, lenders, and auditors to assess credit risk, manage loans, track blockchain-verified transactions, and secure documents.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
