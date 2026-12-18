@@ -1,6 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --color-ink: #101c3a;
+  --color-royal: #2855d9;
+  --color-electric: #12cbea;
+  --color-canvas: #f5f7fb;
+}
+
 @layer base {
+  body {
+    @apply bg-canvas text-ink font-sans;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
